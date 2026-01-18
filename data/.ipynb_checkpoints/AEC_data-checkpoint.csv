@@ -1,0 +1,9 @@
+﻿brand,model,registered_year,mileage,transmission_type,fuel_type,engine_size,engine_noise,engine_light,brake_effectiveness,tyre_tread,target_engine_oil,target_oil_filter,target_coolant,target_spark_plug,target_transmission_fluid,target_wheel_alignment,target_engine_diagnostic,target_brake_pads,target_tyres,target_battery
+Proton,Savvy,2008,201826,Semi,Petrol,1200,Normal,0,Medium,New,1,1,0,0,1,0,0,0,0,0
+Proton,Savvy,2008,213424,Semi,Petrol,1200,Normal,0,Medium,Good,1,1,0,0,0,0,0,0,0,0
+Proton,Savvy,2008,214514,Semi,Petrol,1200,Normal,0,Medium,Good,0,0,0,0,0,0,0,0,0,0
+Perodua,Kancil,2004,120492,Manual,Petrol,850,Normal,0,Medium,New,1,1,0,0,0,0,0,0,0,0
+Perodua,Kancil,2004,135108,Manual,Petrol,850,Normal,0,Medium,Good,1,1,0,0,0,0,0,0,0,0
+Perodua,Kancil,2004,140865,Manual,Petrol,850,Normal,0,Medium,Good,1,1,0,0,1,0,0,0,0,0
+Perodua,Kancil,2004,175237,Manual,Petrol,850,Normal,0,Low,Good,1,1,1,1,1,1,1,1,0,0
+Perodua,Kancil,2004,241904,Manual,Petrol,850,Normal,0,Medium,Good,1,1,0,0,0,0,0,0,0,0
